@@ -41,8 +41,8 @@ A personal learning project that shows how to build a GraphQL API with Apollo Se
 
 ### Installation & Run
 ```bash
-git clone https://github.com/patricnilackshan/graphql-gaming-api.git
-cd graphql-gaming-api
+git clone https://github.com/patricnilackshan/GraphQL-Gaming-API.git
+cd GraphQL-Gaming-API
 npm install
 npm start          # or: npm run dev (nodemon)
 ```
@@ -125,7 +125,7 @@ mutation DeleteGame {
 ## Project Structure
 
 ```
-graphql-gaming-api/
+GraphQL-Gaming-API/
 ├── index.js        # Apollo Server setup and resolvers
 ├── schema.js       # GraphQL type definitions
 ├── _db.js          # In-memory data for games, reviews and authors
